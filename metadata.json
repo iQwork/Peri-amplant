@@ -1,0 +1,8 @@
+{
+  "name": "منصة الدكتور ياسر ضياء الأسدي | Peri-implant Diseases",
+  "description": "أكاديمية الدكتور ياسر ضياء الأسدي التفاعلية لطب وجراحة الفم والأسنان - تصنيف وتشخيص وعلاج أمراض ما حول الزرعات السنية (Peri-implant Diseases Classification, Case Definitions and Treatment)",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
